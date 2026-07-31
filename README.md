@@ -327,7 +327,7 @@ Vmamba/changedetection/datasets/six_dataset/
 Vmamba/changedetection/six_models/
 ```
 
-The corresponding checkpoint is `DynamicEarthNet/MambaMCD_Small_V3/19_model.pth`. The six-temporal scripts require explicit train/test paths so that the training-set normalization statistics can be computed or reused. Their outputs additionally include six full semantic maps and six change-masked semantic maps.
+The corresponding checkpoint is `DynamicEarthNet/MambaMCD_Small_V3/best_model.pth`. The six-temporal scripts require explicit train/test paths so that the training-set normalization statistics can be computed or reused. Their outputs additionally include six full semantic maps and six change-masked semantic maps.
 
 ## Citation
 
