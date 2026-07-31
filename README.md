@@ -99,9 +99,7 @@ cd ../../..
 
 The prepared datasets, VMamba encoder weights, and trained UMLF checkpoints will be released together through a cloud drive.
 
-> **Cloud drive:** To be released.
->
-> <!-- Add the cloud-drive URL here. -->
+> [**Cloud drive**](https://pan.baidu.com/s/1pceJNMhpInwkZaBBfqNe2g).[s7v4]
 
 ### VMamba encoder weights
 
