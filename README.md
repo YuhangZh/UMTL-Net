@@ -124,10 +124,6 @@ download/
 ├── Datasets/
 │   ├── Hi-UCD-256/
 │   ├── WUSU-256/
-├── pretrained_weight/
-│   ├── vssm_tiny_0230_ckpt_epoch_262.pth
-│   ├── vssm_small_0229_ckpt_epoch_222.pth
-│   └── vssm_base_0229_ckpt_epoch_237.pth
 └── saved_models/
     ├── HiUCD/MambaMCD_Small_V3/best_model.pth
     ├── WUSU/MambaMCD_Small_V3/best_model.pth
