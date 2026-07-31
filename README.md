@@ -124,7 +124,6 @@ download/
 ├── Datasets/
 │   ├── Hi-UCD-256/
 │   ├── WUSU-256/
-│   └── DynamicEarthNet/
 ├── pretrained_weight/
 │   ├── vssm_tiny_0230_ckpt_epoch_262.pth
 │   ├── vssm_small_0229_ckpt_epoch_222.pth
@@ -186,18 +185,8 @@ The six-temporal loader expects the same directory names in each split:
 ```text
 DynamicEarthNet/
 ├── train/
-│   ├── im1/
-│   ├── im2/
-│   ├── im3/
-│   ├── im4/
-│   ├── im5/
-│   ├── im6/
-│   ├── mask_im1/
-│   ├── mask_im2/
-│   ├── mask_im3/
-│   ├── mask_im4/
-│   ├── mask_im5/
-│   ├── mask_im6/
+│   ├── im1/ ... im6/
+│   ├── mask_im1/ ... mask_im6/
 │   ├── mask_BCD/
 │   └── train_list.txt
 ├── val/
@@ -211,7 +200,7 @@ DynamicEarthNet/
     ├── mask_BCD/
     └── test_list.txt
 ```
-
+The download link for this dataset is [`DynamicEarthNet`](https://github.com/liuxuanguang/GSTM-SCD).
 For all datasets, each list file contains one sample filename per line. Image and label files belonging to the same sample must share the same stem. Semantic masks must contain class indices rather than visualization colors, and `mask_BCD` must contain binary change masks encoded as 0 (unchanged) and 255 (changed).
 
 ## Model Training
