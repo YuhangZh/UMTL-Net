@@ -151,7 +151,7 @@ Hi-UCD-256/
 └── test_list.txt
 ```
 
-Each line in `train_list.txt` or `test_list.txt` is a sample filename shared by the image and label directories.
+Each line in `train_list.txt` or `test_list.txt` is a sample filename shared by the image and label directories. Our val_list.txt was randomly sampled from the training set.
 
 ### WUSU
 
@@ -231,7 +231,7 @@ python script/train_MambaMCD.py \
   --train_dataset_path "${DATA_ROOT}/Hi-UCD-256" \
   --train_data_list_path "${DATA_ROOT}/Hi-UCD-256/train_list.txt" \
   --test_dataset_path "${DATA_ROOT}/Hi-UCD-256" \
-  --test_data_list_path "${DATA_ROOT}/Hi-UCD-256/train_list.txt" \
+  --test_data_list_path "${DATA_ROOT}/Hi-UCD-256/val_list.txt" \
   --cfg "${PROJECT_ROOT}/Vmamba/changedetection/configs/vssm1/vssm_small_224.yaml" \
   --pretrained_weight_path "${PROJECT_ROOT}/Vmamba/pretrained_weight/vssm_small_0229_ckpt_epoch_222.pth"
 ```
