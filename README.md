@@ -130,9 +130,9 @@ download/
 │   ├── vssm_small_0229_ckpt_epoch_222.pth
 │   └── vssm_base_0229_ckpt_epoch_237.pth
 └── saved_models/
-    ├── HiUCD/MambaMCD_Small_V3/64_model.pth
-    ├── WUSU/MambaMCD_Small_V3/29_model.pth
-    └── DynamicEarthNet/MambaMCD_Small_V3/19_model.pth
+    ├── HiUCD/MambaMCD_Small_V3/best_model.pth
+    ├── WUSU/MambaMCD_Small_V3/best_model.pth
+    └── DynamicEarthNet/MambaMCD_Small_V3/best_model.pth
 ```
 
 Copy `pretrained_weight/` to `Vmamba/pretrained_weight/`. Copy the contents of `saved_models/` to `Vmamba/changedetection/saved_models/`, or pass an absolute checkpoint path to `--resume`. The datasets can be stored anywhere because their locations are supplied through command-line arguments.
@@ -242,7 +242,7 @@ python script/train_MambaMCD.py \
   --train_dataset_path "${DATA_ROOT}/Hi-UCD-256" \
   --train_data_list_path "${DATA_ROOT}/Hi-UCD-256/train_list.txt" \
   --test_dataset_path "${DATA_ROOT}/Hi-UCD-256" \
-  --test_data_list_path "${DATA_ROOT}/Hi-UCD-256/test_list.txt" \
+  --test_data_list_path "${DATA_ROOT}/Hi-UCD-256/train_list.txt" \
   --cfg "${PROJECT_ROOT}/Vmamba/changedetection/configs/vssm1/vssm_small_224.yaml" \
   --pretrained_weight_path "${PROJECT_ROOT}/Vmamba/pretrained_weight/vssm_small_0229_ckpt_epoch_222.pth"
 ```
