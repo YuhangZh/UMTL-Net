@@ -103,7 +103,7 @@ The prepared datasets, VMamba encoder weights, and trained UMLF checkpoints will
 
 ### VMamba encoder weights
 
-The main weights for this project is under [`Vmamba/changedetection`](Vmamba/changedetection).
+The main weights for this project is under [`ChangeMamba`](https://github.com/ChenHongruixuan/ChangeMamba).
 
 ### Trained UMLF checkpoints
 
